@@ -4,29 +4,33 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="container footer-inner">
-        <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+        <div className="footer-brand">
           <img
             src="https://vintushtech.com/static/website/images/favicon.png"
             alt="vintushtech"
-            width={28}
-            height={28}
+            width={30}
+            height={30}
             style={{ borderRadius: 6, objectFit: 'contain', display: 'block', flexShrink: 0 }}
           />
           <div>
-            <strong style={{ color: 'var(--ink-primary)' }}>
-              Built by{' '}
-              <a
-                href="https://vintushtech.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{ color: 'var(--accent-emerald)', textDecoration: 'none' }}
-              >
-                vintushtech.com
-              </a>{' '}
-              | 100% Ownership
-            </strong>
-            <div style={{ marginTop: 2, fontSize: '0.78rem', color: 'var(--ink-muted)' }}>
-              Service Demo: SEBI Research Analyst (RA) Compliant Website &amp; Subscriber Portal - WCAG 2.2 AA &amp; IS 17802 Ready
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+              <strong style={{ color: 'var(--ink-primary)', fontSize: '0.92rem' }}>
+                Built by{' '}
+                <a
+                  href="https://vintushtech.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: 'var(--accent-emerald)', textDecoration: 'none' }}
+                >
+                  vintushtech.com
+                </a>
+              </strong>
+              <span className="badge badge-info" style={{ fontSize: '0.7rem', padding: '2px 8px' }}>
+                100% Ownership
+              </span>
+            </div>
+            <div style={{ marginTop: 3, fontSize: '0.78rem', color: 'var(--ink-muted)' }}>
+              Service Demo: SEBI Research Analyst (RA) Website &amp; Subscriber Portal · WCAG 2.2 AA &amp; IS 17802 Ready
             </div>
           </div>
         </div>
@@ -38,7 +42,7 @@ export function Footer() {
             rel="noopener noreferrer"
             className="footer-link"
           >
-            Home
+            vintushtech.com
           </a>
           <a
             href="https://vintushtech.com/services/"
