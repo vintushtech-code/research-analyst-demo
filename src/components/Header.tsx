@@ -12,16 +12,14 @@ export function Header({ activeTab, onTabChange, isUnlocked }: HeaderProps) {
   return (
     <header className="site-header">
       <div className="container header-inner">
-        {/* Left: Brand & RA Badge + LIVE DEMO pill */}
+        {/* Left: vintushtech.com Brand + RA Demo Badge */}
         <div className="brand-group">
           <a
-            href="#top"
+            href="https://vintushtech.com/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="brand-logo-wrap"
-            aria-label="vintushtech RA Demo Home"
-            onClick={(e) => {
-              e.preventDefault();
-              onTabChange('public');
-            }}
+            aria-label="Visit vintushtech.com main website"
           >
             <svg
               width="24"
@@ -30,7 +28,7 @@ export function Header({ activeTab, onTabChange, isUnlocked }: HeaderProps) {
               fill="none"
               aria-hidden="true"
             >
-              <rect width="24" height="24" rx="6" fill="#1d4ed8" />
+              <rect width="24" height="24" rx="6" fill="#065f46" />
               <path
                 d="M7 8.5L12 16L17 8.5"
                 stroke="#ffffff"
@@ -46,7 +44,7 @@ export function Header({ activeTab, onTabChange, isUnlocked }: HeaderProps) {
             |
           </span>
 
-          <span className="partner-badge" aria-label="Research Analyst Demo">
+          <span className="partner-badge" aria-label="Research Analyst Service Demo">
             <span>RA</span>
           </span>
 
@@ -97,8 +95,16 @@ export function Header({ activeTab, onTabChange, isUnlocked }: HeaderProps) {
           </button>
         </nav>
 
-        {/* Right: Book Consultation CTA */}
-        <div>
+        {/* Right: Main Website Links + Book Consultation CTA */}
+        <div className="header-actions">
+          <a
+            href="https://vintushtech.com/services/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="header-site-link"
+          >
+            Services
+          </a>
           <a
             href="https://vintushtech.com/contact/"
             target="_blank"

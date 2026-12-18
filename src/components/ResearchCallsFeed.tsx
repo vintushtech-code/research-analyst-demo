@@ -57,7 +57,7 @@ export function ResearchCallsFeed() {
 
   return (
     <div className="section-stack">
-      {/* Navy Split Hero Banner */}
+      {/* Classic Light Split Hero Banner */}
       <section className="hero-banner" aria-labelledby="calls-feed-heading">
         <div className="hero-banner-content">
           <h1
@@ -66,14 +66,14 @@ export function ResearchCallsFeed() {
               margin: 0,
               fontSize: 'clamp(1.5rem, 2.5vw, 2.1rem)',
               fontWeight: 700,
-              color: '#ffffff',
+              color: 'var(--ink-primary)',
               lineHeight: 1.2,
               letterSpacing: '-0.02em',
             }}
           >
             Research Calls &amp; Model Portfolio Feed
           </h1>
-          <p style={{ margin: 0, fontSize: '0.9rem', color: '#cbd5e1' }}>
+          <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--ink-muted)' }}>
             SEBI-compliant equity recommendations with timestamped IST logs and conflict disclosures.
           </p>
           <div style={{ marginTop: 4 }}>
@@ -141,8 +141,8 @@ export function ResearchCallsFeed() {
                     gap: 10,
                     padding: 12,
                     borderRadius: 'var(--radius-inner)',
-                    background: '#f0f6ff',
-                    border: '1px solid #dbeafe',
+                    background: 'var(--bg-sage)',
+                    border: '1px solid var(--border-subtle)',
                     fontSize: '0.84rem',
                   }}
                 >

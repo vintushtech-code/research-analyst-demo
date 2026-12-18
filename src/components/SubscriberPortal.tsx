@@ -153,7 +153,7 @@ export function SubscriberPortal({
         email: subscriberEmail,
       },
       theme: {
-        color: '#1d4ed8',
+        color: '#065f46',
       },
       handler: (response) => {
         const pid = response.razorpay_payment_id || 'pay_test_Vintush999';
@@ -188,7 +188,7 @@ export function SubscriberPortal({
                   margin: 0,
                   fontSize: 'clamp(1.5rem, 2.5vw, 2.1rem)',
                   fontWeight: 700,
-                  color: '#ffffff',
+                  color: 'var(--ink-primary)',
                   lineHeight: 1.2,
                   letterSpacing: '-0.02em',
                 }}
@@ -196,10 +196,10 @@ export function SubscriberPortal({
                 Subscriber Onboarding &amp; Razorpay Test Mode Checkout
               </h1>
 
-              <p style={{ margin: 0, fontSize: '0.9rem', color: '#cbd5e1' }}>
-                Flow: <strong style={{ color: '#ffffff' }}>KYC/MITC Consent Verified</strong> -&gt;{' '}
-                <strong style={{ color: '#ffffff' }}>Razorpay Test Mode Payment</strong> -&gt;{' '}
-                <strong style={{ color: '#ffffff' }}>Instant Subscriber Vault Access</strong>
+              <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--ink-muted)' }}>
+                Flow: <strong style={{ color: 'var(--ink-primary)' }}>KYC/MITC Consent Verified</strong> -&gt;{' '}
+                <strong style={{ color: 'var(--ink-primary)' }}>Razorpay Test Mode Payment</strong> -&gt;{' '}
+                <strong style={{ color: 'var(--ink-primary)' }}>Instant Subscriber Vault Access</strong>
               </p>
             </div>
 
@@ -286,7 +286,7 @@ export function SubscriberPortal({
             </div>
 
             {/* Checkout Summary & Dual-Mode Buttons */}
-            <div className="plan-card-blue" style={{ display: 'grid', gap: 16 }}>
+            <div className="plan-card-featured" style={{ display: 'grid', gap: 16 }}>
               <div>
                 <div style={{ fontSize: '0.8rem', color: 'var(--ink-muted)' }}>Order Summary</div>
                 <div style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--ink-primary)', marginTop: 2 }}>
@@ -305,9 +305,9 @@ export function SubscriberPortal({
                   padding: 12,
                   borderRadius: 10,
                   background: '#ffffff',
-                  border: '1px solid #dbeafe',
+                  border: '1px solid var(--accent-emerald-border)',
                   fontSize: '0.8rem',
-                  color: 'var(--status-info-ink)',
+                  color: 'var(--accent-emerald)',
                 }}
               >
                 {razorpayTestKey
@@ -369,7 +369,7 @@ export function SubscriberPortal({
                   margin: 0,
                   fontSize: 'clamp(1.5rem, 2.5vw, 2.1rem)',
                   fontWeight: 700,
-                  color: '#ffffff',
+                  color: 'var(--ink-primary)',
                   lineHeight: 1.2,
                   letterSpacing: '-0.02em',
                 }}
@@ -377,9 +377,9 @@ export function SubscriberPortal({
                 Subscriber Research Vault
               </h1>
 
-              <p style={{ margin: 0, fontSize: '0.88rem', color: '#cbd5e1' }}>
-                Welcome, <strong style={{ color: '#ffffff' }}>{subscriberName}</strong> ({subscriberEmail}) · Payment ID:{' '}
-                <strong style={{ color: '#ffffff' }}>{paymentId}</strong>
+              <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--ink-muted)' }}>
+                Welcome, <strong style={{ color: 'var(--ink-primary)' }}>{subscriberName}</strong> ({subscriberEmail}) · Payment ID:{' '}
+                <strong style={{ color: 'var(--ink-primary)' }}>{paymentId}</strong>
               </p>
 
               <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginTop: 4 }}>

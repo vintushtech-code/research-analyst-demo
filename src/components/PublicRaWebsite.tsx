@@ -28,7 +28,7 @@ export function PublicRaWebsite({ onSelectPlanAndGoToPortal }: PublicRaWebsitePr
 
   return (
     <div className="section-stack">
-      {/* 1. Navy Split Hero Banner - RA Firm Identity */}
+      {/* 1. Classic Light Split Hero Banner - RA Firm Identity */}
       <section className="hero-banner" aria-labelledby="firm-identity-heading">
         <div className="hero-banner-content">
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
@@ -45,7 +45,7 @@ export function PublicRaWebsite({ onSelectPlanAndGoToPortal }: PublicRaWebsitePr
               margin: 0,
               fontSize: 'clamp(1.6rem, 2.8vw, 2.25rem)',
               fontWeight: 700,
-              color: '#ffffff',
+              color: 'var(--ink-primary)',
               lineHeight: 1.2,
               letterSpacing: '-0.02em',
             }}
@@ -53,14 +53,14 @@ export function PublicRaWebsite({ onSelectPlanAndGoToPortal }: PublicRaWebsitePr
             {FIRM_IDENTITY.firmName}
           </h1>
 
-          <p style={{ margin: 0, fontSize: '0.92rem', color: '#cbd5e1' }}>
-            Compliance Standard: <strong style={{ color: '#ffffff' }}>{FIRM_IDENTITY.complianceFramework}</strong> |{' '}
-            Engineered by <strong style={{ color: '#ffffff' }}>{FIRM_IDENTITY.engineeredBy}</strong>
+          <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--ink-muted)' }}>
+            Compliance Standard: <strong style={{ color: 'var(--ink-primary)' }}>{FIRM_IDENTITY.complianceFramework}</strong> |{' '}
+            Engineered by <strong style={{ color: 'var(--ink-primary)' }}>{FIRM_IDENTITY.engineeredBy}</strong>
           </p>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 4 }}>
             {FIRM_IDENTITY.statusPills.map((pill) => (
-              <span key={pill} className="badge badge-white" style={{ color: 'var(--accent-blue)' }}>
+              <span key={pill} className="badge badge-white" style={{ color: 'var(--accent-emerald)' }}>
                 <CheckCircle2 size={13} aria-hidden="true" />
                 <span>{pill}</span>
               </span>
@@ -291,9 +291,9 @@ export function PublicRaWebsite({ onSelectPlanAndGoToPortal }: PublicRaWebsitePr
 
         <div className="grid-3">
           {SUBSCRIPTION_PLANS.map((plan, idx) => {
-            const isGreen = idx === 1;
-            const cardClass = isGreen ? 'plan-card-green' : idx === 0 ? 'plan-card-blue' : 'card-surface';
-            const btnClass = isGreen ? 'btn btn-emerald' : 'btn btn-primary';
+            const isFeatured = idx === 1;
+            const cardClass = isFeatured ? 'plan-card-featured' : 'plan-card-soft';
+            const btnClass = 'btn btn-primary';
 
             return (
               <div
@@ -307,7 +307,7 @@ export function PublicRaWebsite({ onSelectPlanAndGoToPortal }: PublicRaWebsitePr
                       {plan.name}
                     </h3>
                     {plan.badge && (
-                      <span className={`badge ${isGreen ? 'badge-success' : 'badge-info'}`}>
+                      <span className={`badge ${isFeatured ? 'badge-success' : 'badge-info'}`}>
                         {plan.badge}
                       </span>
                     )}
