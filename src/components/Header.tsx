@@ -21,22 +21,13 @@ export function Header({ activeTab, onTabChange, isUnlocked }: HeaderProps) {
             className="brand-logo-wrap"
             aria-label="Visit vintushtech.com main website"
           >
-            <svg
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              aria-hidden="true"
-            >
-              <rect width="24" height="24" rx="6" fill="#065f46" />
-              <path
-                d="M7 8.5L12 16L17 8.5"
-                stroke="#ffffff"
-                strokeWidth="2.2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
+            <img
+              src="https://vintushtech.com/static/website/images/favicon.png"
+              alt="vintushtech"
+              width={26}
+              height={26}
+              style={{ borderRadius: 6, objectFit: 'contain', display: 'block' }}
+            />
             <span className="brand-wordmark">vintushtech</span>
           </a>
 
