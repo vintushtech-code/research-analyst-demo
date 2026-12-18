@@ -205,8 +205,10 @@ export function SubscriberPortal({
 
             <div className="hero-banner-media">
               <img
-                src="/images/hero-checkout-lock.png"
+                src="/images/hero-checkout-lock.webp"
                 alt="Secure padlock and verified checkmark glassmorphism illustration"
+                decoding="async"
+                fetchPriority="high"
               />
             </div>
           </section>
@@ -397,8 +399,10 @@ export function SubscriberPortal({
 
             <div className="hero-banner-media">
               <img
-                src="/images/hero-vault.png"
+                src="/images/hero-vault.webp"
                 alt="Protected digital research reports vault illustration"
+                decoding="async"
+                fetchPriority="high"
               />
             </div>
           </section>
@@ -416,6 +420,8 @@ export function SubscriberPortal({
                       src={report.imageUrl}
                       alt={report.title}
                       className="card-media-img"
+                      loading="lazy"
+                      decoding="async"
                     />
                     <span className="badge badge-info" style={{ marginBottom: 10 }}>
                       PDF/UA · Watermarked · Device-Locked

@@ -83,8 +83,10 @@ export function ResearchCallsFeed() {
 
         <div className="hero-banner-media">
           <img
-            src="/images/hero-calls-desk.png"
+            src="/images/hero-calls-desk.webp"
             alt="Dual monitor equity research desk overlooking financial district"
+            decoding="async"
+            fetchPriority="high"
           />
         </div>
       </section>

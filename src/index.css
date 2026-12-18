@@ -57,6 +57,7 @@ body {
   min-height: 100vh;
   background-color: var(--bg-canvas);
   color: var(--ink-body);
+  overflow-x: hidden;
 }
 
 /* WCAG 2.2 AA & IS 17802 Focus Styles */
@@ -572,6 +573,48 @@ body {
 }
 
 @media (max-width: 720px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .header-inner {
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-tabs {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-tab-btn {
+    padding: 6px 10px;
+    font-size: 0.78rem;
+  }
+
+  .main-content {
+    padding: 16px 0 40px;
+  }
+
+  .section-stack {
+    gap: 18px;
+  }
+
+  .hero-banner-content {
+    padding: 18px;
+    gap: 10px;
+  }
+
+  .hero-banner-media {
+    min-height: 180px;
+    max-height: 220px;
+  }
+
   .grid-2,
   .grid-3 {
     grid-template-columns: 1fr;
@@ -581,6 +624,15 @@ body {
   .card-surface,
   .plan-card-soft,
   .plan-card-featured {
+    padding: 16px;
+  }
+
+  .btn {
+    text-align: center;
+    white-space: normal;
+  }
+
+  .modal-dialog {
     padding: 18px;
   }
 }

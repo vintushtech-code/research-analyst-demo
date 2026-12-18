@@ -70,8 +70,10 @@ export function PublicRaWebsite({ onSelectPlanAndGoToPortal }: PublicRaWebsitePr
 
         <div className="hero-banner-media">
           <img
-            src="/images/hero-financial-district.jpg"
+            src="/images/hero-financial-district.webp"
             alt="Mumbai Financial District modern glass towers at sunrise"
+            decoding="async"
+            fetchPriority="high"
           />
           <span className="hero-media-tag">Mumbai / Financial District</span>
         </div>
@@ -161,9 +163,11 @@ export function PublicRaWebsite({ onSelectPlanAndGoToPortal }: PublicRaWebsitePr
           <div className="card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 14 }}>
             <div>
               <img
-                src="/images/resource-charter.png"
+                src="/images/resource-charter.webp"
                 alt="Investor Charter accessible document illustration"
                 className="card-media-img"
+                loading="lazy"
+                decoding="async"
               />
               <span className="badge badge-info" style={{ marginBottom: 10 }}>
                 Dec 8, 2025 Circular Ready
@@ -190,9 +194,11 @@ export function PublicRaWebsite({ onSelectPlanAndGoToPortal }: PublicRaWebsitePr
           <div className="card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 14 }}>
             <div>
               <img
-                src="/images/resource-scores.png"
+                src="/images/resource-scores.webp"
                 alt="SCORES 2.0 and SMART ODR linked escalation portals illustration"
                 className="card-media-img"
+                loading="lazy"
+                decoding="async"
               />
               <span className="badge badge-success" style={{ marginBottom: 10 }}>
                 SEBI Escalation Portals
@@ -230,9 +236,11 @@ export function PublicRaWebsite({ onSelectPlanAndGoToPortal }: PublicRaWebsitePr
           <div className="card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 14 }}>
             <div>
               <img
-                src="/images/resource-nodal.png"
+                src="/images/resource-nodal.webp"
                 alt="Nodal Officer compliance support illustration"
                 className="card-media-img"
+                loading="lazy"
+                decoding="async"
               />
               <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 10 }}>
                 <span className="badge badge-warn">

@@ -294,7 +294,7 @@ export const PROTECTED_REPORTS: ProtectedReport[] = [
     publishedAtIst: '18 Dec 2026, 09:30 AM IST',
     pages: 18,
     fileSize: '1.4 MB',
-    imageUrl: '/images/report-banking.png',
+    imageUrl: '/images/report-banking.webp',
     summary:
       'Comprehensive margin, deposit growth, and unsecured credit normalization analysis across 12 scheduled commercial banks.',
     highlights: [
@@ -315,7 +315,7 @@ export const PROTECTED_REPORTS: ProtectedReport[] = [
     publishedAtIst: '14 Dec 2026, 04:00 PM IST',
     pages: 22,
     fileSize: '1.8 MB',
-    imageUrl: '/images/report-it.png',
+    imageUrl: '/images/report-it.webp',
     summary:
       'Evaluation of Tier-1 and Mid-Cap IT deal wins, GenAI pilot-to-production conversion, and FY27 constant-currency guidance.',
     highlights: [
@@ -336,7 +336,7 @@ export const PROTECTED_REPORTS: ProtectedReport[] = [
     publishedAtIst: '10 Dec 2026, 11:30 AM IST',
     pages: 10,
     fileSize: '860 KB',
-    imageUrl: '/images/report-portfolio.png',
+    imageUrl: '/images/report-portfolio.webp',
     summary:
       'Monthly allocation review detailing profit booking in TRENT and redeployment into quality large-cap financials.',
     highlights: [
